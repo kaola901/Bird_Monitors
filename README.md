@@ -2,7 +2,7 @@
 
 Bird_Monitors is an on-site seven-class bird detection dataset collected from fixed river and lake monitoring cameras. Targets are often small and appear against water, shore and vegetation. Images are 2560×1440 or 1920×1080.
 
-The released split is site-day: images from the same site on the same day stay in only one of train, val or test. Site names are not retained on the images. The site-name overlay is covered; other camera OSD such as timestamps may remain. Use the latest release.
+The released split is site-day: images from the same site on the same day stay in only one of train, val or test.
 
 ## Classes
 
